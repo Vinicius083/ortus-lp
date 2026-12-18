@@ -16,10 +16,11 @@ export const site = {
   whatsapp: "[SEU WHATSAPP]",
 } as const;
 
+/** `n`: o número da seção, igual ao rótulo dela na página. */
 export const nav = [
-  { href: "#fazemos", label: "O que fazemos" },
-  { href: "#jeito", label: "Como trabalhamos" },
-  { href: "#antes-do-sol", label: "Antes do Sol" },
+  { href: "#fazemos", label: "O que fazemos", n: "02" },
+  { href: "#jeito", label: "Como trabalhamos", n: "04" },
+  { href: "#antes-do-sol", label: "Antes do Sol", n: "06" },
 ] as const;
 
 export const cta = {
