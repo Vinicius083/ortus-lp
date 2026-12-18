@@ -8,6 +8,7 @@ import { Promises } from "@/components/sections/Promises";
 import { Pillars } from "@/components/sections/Pillars";
 import { AntesDoSol } from "@/components/sections/AntesDoSol";
 import { Contact } from "@/components/sections/Contact";
+import { Footer } from "@/components/sections/Footer";
 
 export default function Home() {
   return (
@@ -33,6 +34,7 @@ export default function Home() {
           <Contact />
         </div>
       </main>
+      <Footer />
     </>
   );
 }
