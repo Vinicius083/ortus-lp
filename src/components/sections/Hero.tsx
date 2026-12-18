@@ -26,15 +26,19 @@ export function Hero() {
 
         <HeroGlobe place={hero.globeLabel.place} line={hero.globeLabel.line} />
 
-        {/* No celular o globo nasce na base do hero, como um horizonte */}
-        <div className="wrap pointer-events-none relative z-[2] flex min-h-[780px] flex-col gap-8 pt-28 pb-[100vw] min-[760px]:pb-24">
+        {/*
+          Abaixo de 1024px o globo nasce na base do hero, como um horizonte:
+          o padding inferior reserva a parte visível dele, min(88vw, 704px)
+          (ver HORIZON_* em dawn-globe.ts), mais 48px de respiro após os botões.
+        */}
+        <div className="wrap pointer-events-none relative z-[2] flex flex-col gap-8 pt-14 pb-[calc(min(88vw,704px)+48px)] lg:min-h-[780px] lg:pt-28 lg:pb-24">
           <p style={rise(0)} className="hero-rise rotulo m-0 text-sol-3">
             {hero.eyebrow}
           </p>
           <h1
             id="hero-title"
             style={rise(1)}
-            className="hero-rise m-0 max-w-[6ch] text-[clamp(72px,10.5vw,176px)] leading-[0.95] font-thin tracking-[-0.03em]"
+            className="hero-rise m-0 max-w-[6ch] text-[clamp(72px,10.5vw,160px)] leading-[0.95] font-thin tracking-[-0.03em]"
           >
             {hero.title}
           </h1>

@@ -58,7 +58,18 @@ const SUN_END = LINE_AT - 14;
 const SUN_SCROLL = 70;
 const INTRO_MS = 4200;
 const RING_PERIOD_MS = 3600;
-const NARROW = 760;
+/** Abaixo desta largura o globo vira horizonte na base do hero. */
+export const NARROW = 1024;
+/** Largura máxima do contêiner de conteúdo (`wrap` em globals.css). */
+const CONTAINER = 1440;
+/**
+ * Horizonte (celular e tablet): raio em fração da largura, com teto, e quanto do
+ * raio fica acima do centro. Visível: (1 + HORIZON_RISE) × raio, a partir da base.
+ * O hero reserva esse espaço no padding inferior (ver Hero.tsx).
+ */
+const HORIZON_RADIUS = 0.55;
+const HORIZON_MAX = 440;
+const HORIZON_RISE = 0.6;
 const SEA_DOTS = 2600;
 
 const COLOR = {
@@ -256,7 +267,11 @@ export function createDawnGlobe(options: DawnGlobeOptions): DawnGlobe {
     attr.needsUpdate = true;
   }
 
-  /** Posiciona o globo: à direita no desktop, nascendo na base do hero no celular. */
+  /**
+   * Posiciona o globo. No desktop ele se alinha ao contêiner de conteúdo (até 1440px),
+   * não à tela inteira: em monitores largos fica junto do texto, sem fugir para a borda.
+   * Abaixo de 1024px nasce na base do hero, como um horizonte.
+   */
   function place() {
     width = host.clientWidth || 1;
     height = host.clientHeight || 1;
@@ -265,10 +280,15 @@ export function createDawnGlobe(options: DawnGlobeOptions): DawnGlobe {
     camera.updateProjectionMatrix();
 
     const k = (2 * Math.tan((camera.fov * D2R) / 2) * camera.position.z) / height;
-    const narrow = width < NARROW;
-    const radiusPx = narrow ? width * 0.55 : Math.min(height * 0.48, width * 0.29);
-    const cx = narrow ? width * 0.5 : width * 0.745;
-    const cy = narrow ? height - radiusPx * 0.82 : height * 0.54;
+    // Mesma media query do CSS (lg), para o globo e o texto trocarem de layout juntos
+    const narrow = !window.matchMedia(`(min-width: ${NARROW}px)`).matches;
+    const container = Math.min(width, CONTAINER);
+    const containerLeft = (width - container) / 2;
+    const radiusPx = narrow
+      ? Math.min(width * HORIZON_RADIUS, HORIZON_MAX)
+      : Math.min(height * 0.46, container * 0.28);
+    const cx = narrow ? width * 0.5 : containerLeft + container * 0.76;
+    const cy = narrow ? height - radiusPx * HORIZON_RISE : height * 0.54;
     const base = radiusPx * k;
 
     globe.scale.setScalar(base);
