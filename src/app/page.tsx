@@ -6,6 +6,7 @@ import { Dawn } from "@/components/sections/Dawn";
 import { HowWeWork } from "@/components/sections/HowWeWork";
 import { Promises } from "@/components/sections/Promises";
 import { Pillars } from "@/components/sections/Pillars";
+import { AntesDoSol } from "@/components/sections/AntesDoSol";
 
 export default function Home() {
   return (
@@ -27,6 +28,7 @@ export default function Home() {
           <HowWeWork />
           <Promises />
           <Pillars />
+          <AntesDoSol />
         </div>
       </main>
     </>
