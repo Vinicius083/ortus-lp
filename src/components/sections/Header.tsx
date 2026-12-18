@@ -45,21 +45,21 @@ export function Header() {
         light ? "border-dia-2 bg-dia-5" : "border-linha-escura bg-madrugada-1"
       }`}
     >
-      <div className="wrap flex h-18 items-center gap-8">
+      <div className="wrap flex h-18 items-center gap-4 min-[400px]:gap-8">
         <a href="#topo" aria-label="Ortus, início" className="flex shrink-0">
           <Image
             src={logoNegativa}
             alt=""
             height={30}
             width={135}
-            className={light ? "hidden" : "block h-[30px] w-auto"}
+            className={light ? "hidden" : "block h-[27px] w-auto min-[400px]:h-[30px]"}
           />
           <Image
             src={logoPositiva}
             alt=""
             height={30}
             width={135}
-            className={light ? "block h-[30px] w-auto" : "hidden"}
+            className={light ? "block h-[27px] w-auto min-[400px]:h-[30px]" : "hidden"}
           />
         </a>
 

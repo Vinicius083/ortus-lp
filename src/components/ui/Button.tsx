@@ -16,7 +16,8 @@ const variants: Record<Variant, string> = {
 
 const sizes: Record<Size, string> = {
   md: "min-h-12 px-7 py-[17px]",
-  sm: "min-h-11 px-5 py-3",
+  // No cabeçalho: abaixo de 400px o padding lateral encolhe para caber em 360px
+  sm: "min-h-11 px-3.5 py-3 min-[400px]:px-5",
 };
 
 export function buttonClass(variant: Variant = "fill", size: Size = "md", extra = "") {
