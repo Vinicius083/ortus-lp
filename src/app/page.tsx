@@ -7,6 +7,7 @@ import { HowWeWork } from "@/components/sections/HowWeWork";
 import { Promises } from "@/components/sections/Promises";
 import { Pillars } from "@/components/sections/Pillars";
 import { AntesDoSol } from "@/components/sections/AntesDoSol";
+import { Contact } from "@/components/sections/Contact";
 
 export default function Home() {
   return (
@@ -29,6 +30,7 @@ export default function Home() {
           <Promises />
           <Pillars />
           <AntesDoSol />
+          <Contact />
         </div>
       </main>
     </>
