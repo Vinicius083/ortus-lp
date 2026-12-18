@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ortus · site institucional
 
-## Getting Started
+Next.js 16 (App Router, TypeScript estrito), Tailwind CSS v4, three.js e GSAP.
 
-First, run the development server:
+## Rodar
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+pnpm dev          # http://localhost:3000
+pnpm build        # build de produção
+pnpm start        # serve o build
+pnpm lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Pronto para a Vercel. Defina `NEXT_PUBLIC_SITE_URL` (padrão: `https://ortustec.com`). É a URL usada no canonical, na imagem Open Graph, no `sitemap.xml` e no `robots.txt`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Onde editar
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| O quê | Onde |
+| --- | --- |
+| **Todos os textos** (seções, serviços, passos, promessas, pilares, estoque de exemplo, opções do formulário, mensagens de erro) | `src/content/site.ts` |
+| Placeholders `[SEU E-MAIL]`, `[SEU WHATSAPP]` | `site.email` e `site.whatsapp`, no mesmo arquivo |
+| Placeholder `[DATA E LOCAL]` | `antesDoSol.next` |
+| Cores, fonte e utilitários da marca (`rotulo`, `wrap`) | `src/app/globals.css` (`@theme`) |
+| Animações de rolagem | `src/components/motion/ScrollAnimations.tsx` |
+| Cena 3D do globo | `src/lib/dawn-globe.ts` |
+| Nascer do sol e hora em João Pessoa | `src/lib/sun.ts` |
 
-## Learn More
+## Formulário de contato
 
-To learn more about Next.js, take a look at the following resources:
+A Server Action fica em `src/app/actions.ts`. Por enquanto ela só valida os campos (zod) e responde sucesso: nenhuma mensagem é enviada. Para plugar o envio por e-mail ou WhatsApp, troque o `TODO` em `sendContact`, logo depois da validação, usando `parsed.data`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Estrutura
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+  app/          layout, página, globals.css, Server Action, OG image, ícones, sitemap, robots
+  assets/       fontes Kind Sans (woff2) e logos oficiais (SVG)
+  components/
+    sections/   uma seção por arquivo (Server Components; "use client" só onde há estado)
+    three/      DawnGlobe (carregado com next/dynamic, ssr: false, depois do conteúdo principal)
+    motion/     ScrollAnimations (useGSAP + gsap.matchMedia)
+    ui/         Button, SectionHeading
+  content/      site.ts: todos os textos
+  data/         land-points.json: pontos de terra do globo
+  lib/          dawn-globe.ts, sun.ts, orto.ts (geometria do símbolo), use-reduced-motion.ts
+```
 
-## Deploy on Vercel
+## Notas
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Pontos de terra do globo:** `src/data/land-points.json` é gerado por `pnpm gen:land` (Natural Earth 1:110m, malha de Fibonacci, sem a Antártida).
+- **Movimento reduzido:** com `prefers-reduced-motion`, o globo aparece parado, já com o amanhecer na Ponta do Seixas, as promessas aparecem todas e não há animação de rolagem. O site reage se a preferência mudar com a página aberta.
+- **Fonte:** Kind Sans é da Gravitype. Para uso comercial, a família precisa de licença.
+- `ortus-design-system/` é a referência da marca (tokens, logos, componentes) e fica fora do lint e do TypeScript.
