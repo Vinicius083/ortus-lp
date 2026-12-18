@@ -9,6 +9,7 @@ import { Pillars } from "@/components/sections/Pillars";
 import { AntesDoSol } from "@/components/sections/AntesDoSol";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/sections/Footer";
+import { ScrollAnimations } from "@/components/motion/ScrollAnimations";
 
 export default function Home() {
   return (
@@ -35,6 +36,7 @@ export default function Home() {
         </div>
       </main>
       <Footer />
+      <ScrollAnimations />
     </>
   );
 }
