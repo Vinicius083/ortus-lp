@@ -56,11 +56,11 @@ export function ContactForm() {
     <form action={formAction} noValidate className="flex flex-col gap-6">
       <div className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6">
         <div className="flex flex-col gap-2">
-          <label htmlFor="nome" className="rotulo">
+          <label htmlFor="campo-nome" className="rotulo">
             {form.name}
           </label>
           <input
-            id="nome"
+            id="campo-nome"
             name="nome"
             required
             autoComplete="name"
@@ -71,11 +71,11 @@ export function ContactForm() {
           <FieldError id="nome-erro" message={err("nome")} />
         </div>
         <div className="flex flex-col gap-2">
-          <label htmlFor="empresa" className="rotulo">
+          <label htmlFor="campo-empresa" className="rotulo">
             {form.company}
           </label>
           <input
-            id="empresa"
+            id="campo-empresa"
             name="empresa"
             autoComplete="organization"
             defaultValue={value("empresa")}
@@ -87,11 +87,11 @@ export function ContactForm() {
       </div>
 
       <div className="flex flex-col gap-2">
-        <label htmlFor="contato" className="rotulo">
+        <label htmlFor="campo-contato" className="rotulo">
           {form.contact}
         </label>
         <input
-          id="contato"
+          id="campo-contato"
           name="contato"
           required
           autoComplete="email"
@@ -128,11 +128,11 @@ export function ContactForm() {
       </fieldset>
 
       <div className="flex flex-col gap-2">
-        <label htmlFor="hoje" className="rotulo">
+        <label htmlFor="campo-hoje" className="rotulo">
           {form.today}
         </label>
         <textarea
-          id="hoje"
+          id="campo-hoje"
           name="hoje"
           rows={4}
           defaultValue={value("hoje")}
