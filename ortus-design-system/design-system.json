@@ -1,0 +1,169 @@
+{
+ "v": 3,
+ "assetGroups": {
+  "Grafismos": {
+   "files": {
+    "orto-sol-inteiro-escuro.svg": {
+     "blob": "dd298e71f7422e0869e47daca0013d31",
+     "name": "orto-sol-inteiro-escuro.svg",
+     "size": 2109,
+     "type": "image/svg+xml"
+    },
+    "orto-sol-inteiro.svg": {
+     "blob": "739fa1552f77e338050d8e7ce60706f4",
+     "name": "orto-sol-inteiro.svg",
+     "size": 2109,
+     "type": "image/svg+xml"
+    }
+   },
+   "name": "Grafismos",
+   "order": [
+    "orto-sol-inteiro.svg",
+    "orto-sol-inteiro-escuro.svg"
+   ],
+   "tile": "l"
+  },
+  "Logo": {
+   "files": {
+    "orto-simbolo-claro.svg": {
+     "blob": "61ae56e5bdd061825bcf5bad522fc73d",
+     "name": "orto-simbolo-claro.svg",
+     "size": 592,
+     "type": "image/svg+xml"
+    },
+    "orto-simbolo-escuro.svg": {
+     "blob": "1a1ad7e6cd2feb7ed920dbb2dadca59d",
+     "name": "orto-simbolo-escuro.svg",
+     "size": 592,
+     "type": "image/svg+xml"
+    },
+    "orto-simbolo.svg": {
+     "blob": "990350b086a811b8f1907956f5b6b752",
+     "name": "orto-simbolo.svg",
+     "size": 592,
+     "type": "image/svg+xml"
+    },
+    "ortus-horizontal-mono-clara.svg": {
+     "blob": "ab84d52964413fd3caf6b709b7764bc6",
+     "name": "ortus-horizontal-mono-clara.svg",
+     "size": 22681,
+     "type": "image/svg+xml"
+    },
+    "ortus-horizontal-mono-escura.svg": {
+     "blob": "f060cd11df5ac127560108ed717fd72f",
+     "name": "ortus-horizontal-mono-escura.svg",
+     "size": 22681,
+     "type": "image/svg+xml"
+    },
+    "ortus-horizontal-negativa.svg": {
+     "blob": "32ad0b7f1b85891735f4d6085faa73ea",
+     "name": "ortus-horizontal-negativa.svg",
+     "size": 22681,
+     "type": "image/svg+xml"
+    },
+    "ortus-horizontal-positiva.svg": {
+     "blob": "f0934339b6d3af099bc2562ae363c174",
+     "name": "ortus-horizontal-positiva.svg",
+     "size": 22681,
+     "type": "image/svg+xml"
+    },
+    "ortus-icone-app.svg": {
+     "blob": "d70daf1bb073804c654bee59a8ee6390",
+     "name": "ortus-icone-app.svg",
+     "size": 688,
+     "type": "image/svg+xml"
+    },
+    "ortus-logotipo-claro.svg": {
+     "blob": "1bcb92bd9d671b36e5e1b8e7c8ef42a2",
+     "name": "ortus-logotipo-claro.svg",
+     "size": 21530,
+     "type": "image/svg+xml"
+    },
+    "ortus-logotipo-escuro.svg": {
+     "blob": "ba4db21b993f4fb6c04a1eb745d6789c",
+     "name": "ortus-logotipo-escuro.svg",
+     "size": 21530,
+     "type": "image/svg+xml"
+    },
+    "ortus-vertical-mono-clara.svg": {
+     "blob": "958cafb951658266c584b68287a9c2ae",
+     "name": "ortus-vertical-mono-clara.svg",
+     "size": 23175,
+     "type": "image/svg+xml"
+    },
+    "ortus-vertical-mono-escura.svg": {
+     "blob": "0861b913eebcf67b70e1a5d991dd2e1b",
+     "name": "ortus-vertical-mono-escura.svg",
+     "size": 23175,
+     "type": "image/svg+xml"
+    },
+    "ortus-vertical-negativa.svg": {
+     "blob": "606b4afc6aee71470c7b660d8eaa9445",
+     "name": "ortus-vertical-negativa.svg",
+     "size": 23175,
+     "type": "image/svg+xml"
+    },
+    "ortus-vertical-positiva.svg": {
+     "blob": "eecba3c5eba174fb89e205039ca57179",
+     "name": "ortus-vertical-positiva.svg",
+     "size": 23175,
+     "type": "image/svg+xml"
+    }
+   },
+   "name": "Logo",
+   "order": [
+    "ortus-horizontal-positiva.svg",
+    "ortus-horizontal-negativa.svg",
+    "ortus-horizontal-mono-escura.svg",
+    "ortus-horizontal-mono-clara.svg",
+    "ortus-vertical-positiva.svg",
+    "ortus-vertical-negativa.svg",
+    "ortus-vertical-mono-escura.svg",
+    "ortus-vertical-mono-clara.svg",
+    "orto-simbolo.svg",
+    "orto-simbolo-escuro.svg",
+    "orto-simbolo-claro.svg",
+    "ortus-logotipo-escuro.svg",
+    "ortus-logotipo-claro.svg",
+    "ortus-icone-app.svg"
+   ]
+  }
+ },
+ "blobs": {},
+ "createdOnFiles": {
+  "at": "2026-12-18T02:57:25Z",
+  "v": 1
+ },
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "groups": [
+  "Logo",
+  "Grafismos"
+ ],
+ "lastChange": {
+  "by": "Vinicius",
+  "via": "Claude (chat)",
+  "at": "2026-12-18T03:27:35Z",
+  "note": "Componentes com glow; React 18.3.1 junto do sistema"
+ },
+ "layout": "files",
+ "libraries": [
+  {
+   "name": "react",
+   "version": "18.3.1",
+   "global": "React",
+   "file": "components/lib/react.production.min.js"
+  },
+  {
+   "name": "react-dom",
+   "version": "18.3.1",
+   "global": "ReactDOM",
+   "file": "components/lib/react-dom.production.min.js"
+  }
+ ],
+ "namespace": "Ortus",
+ "sections": {},
+ "title": "Ortus"
+}

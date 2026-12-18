@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+/*
+ * Tokens da marca Ortus (Brand Guidelines 1.0 + design system).
+ * Seis cores, da madrugada ao dia; cada uma com 5 variações (1 = mais escura).
+ */
+@theme {
+  --color-*: initial;
+
+  --color-madrugada-1: #171717;
+  --color-madrugada-2: #242423;
+  --color-madrugada-3: #313131;
+  --color-madrugada-4: #414140;
+  --color-madrugada-5: #565655;
+
+  --color-penumbra-1: #363636;
+  --color-penumbra-2: #414141;
+  --color-penumbra-3: #4d4d4d;
+  --color-penumbra-4: #696968;
+  --color-penumbra-5: #868685;
+
+  /* Primeiro Sol: a única cor de destaque. No máximo 5% da tela. */
+  --color-sol-1: #943f26;
+  --color-sol-2: #c24b26;
+  --color-sol-3: #f25623;
+  --color-sol-4: #fb9576;
+  --color-sol-5: #fdcbba;
+
+  --color-bruma-1: #878787;
+  --color-bruma-2: #a2a2a2;
+  --color-bruma-3: #bebebe;
+  --color-bruma-4: #d5d4d3;
+  --color-bruma-5: #e9e8e6;
+
+  --color-areia-1: #949089;
+  --color-areia-2: #b4aea6;
+  --color-areia-3: #cfc8bf;
+  --color-areia-4: #e7dfd4;
+  --color-areia-5: #f0ece6;
+
+  --color-dia-1: #cfcecc;
+  --color-dia-2: #dcdbd8;
+  --color-dia-3: #e6e5e2;
+  --color-dia-4: #f0efec;
+  --color-dia-5: #f8f7f4;
+
+  /* Tokens semânticos do design system */
+  --color-linha-escura: #3a3a3a; /* `linha` no tema Madrugada */
+  --color-sucesso: #2e6b47;
+  --color-atencao: #7a5400;
+  --color-erro: #b3261e;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-sans: var(--font-kind), system-ui, sans-serif;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-sol: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Rótulo: Bold 12px, caixa-alta, +10% */
+@utility rotulo {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Contêiner de página: 1440px, margens laterais de 24 a 128px */
+@utility wrap {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(24px, 6vw, 128px);
+  box-sizing: border-box;
+}
+
+@layer base {
+  :root {
+    --foco: var(--color-sol-3);
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-madrugada-1);
+    color: var(--color-dia-5);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Seções claras: o anel de foco e os rótulos laranja usam #C24B26 */
+  [data-theme="dia"] {
+    --foco: var(--color-sol-2);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--foco);
+    outline-offset: 2px;
+  }
+
+  /* Âncoras não ficam escondidas atrás do cabeçalho fixo */
+  [id] {
+    scroll-margin-top: 72px;
+  }
+}
+
+/* --- Botões ------------------------------------------------------------- */
+
+.btn {
+  transition:
+    box-shadow 0.35s,
+    background-color 0.35s,
+    border-color 0.35s,
+    color 0.5s;
+}
+
+/* O único brilho permitido: hover do botão laranja, camadas de 2, 12, 28 e 56px */
+.btn-fill:hover {
+  box-shadow:
+    0 0 2px 0 rgba(242, 86, 35, 0.55),
+    0 0 12px 1px rgba(242, 86, 35, 0.5),
+    0 0 28px 4px rgba(242, 86, 35, 0.3),
+    0 0 56px 8px rgba(242, 86, 35, 0.15);
+}
+
+/* Secundário: no hover ganha 15% da cor de contraste */
+.btn-stroke-light:hover {
+  background-color: rgba(248, 247, 244, 0.15);
+  border-color: transparent;
+}
+
+.btn-stroke-dark:hover {
+  background-color: rgba(23, 23, 23, 0.15);
+  border-color: transparent;
+}
+
+/* --- Hero: entrada em CSS, sem esperar a hidratação ---------------------- */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(36px);
+  }
+}
+
+.hero-rise {
+  animation: rise 1.2s var(--ease-expo) both;
+  animation-delay: calc(0.15s + var(--i, 0) * 0.1s);
+}
+
+/* --- 02 · O que fazemos: o módulo do núcleo gira no hover ---------------- */
+
+.service-row {
+  transition: background-color 0.4s;
+}
+
+.service-row:hover {
+  background-color: var(--color-madrugada-2);
+}
+
+.service-glyph path {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.7s var(--ease-sol);
+}
+
+.service-row:hover .service-glyph path {
+  transform: rotate(90deg);
+}
+
+.service-arrow {
+  transition:
+    transform 0.4s,
+    color 0.4s;
+}
+
+.service-row:hover .service-arrow {
+  transform: translateX(8px);
+  color: var(--color-sol-3);
+}
+
+/* --- 05 · Pilares: cada ícone reage do seu jeito ----------------------- */
+
+.pillar {
+  transition: background-color 0.4s;
+}
+
+.pillar:hover {
+  background-color: var(--color-dia-4);
+}
+
+.pillar .pl-core,
+.pillar .pl-ray {
+  transform-box: view-box;
+  transform-origin: 0 96px;
+  transition: transform 0.7s var(--ease-sol);
+}
+
+.pillar:hover .pl-core {
+  transform: scale(1.12);
+}
+
+.pillar:hover .pl-ray {
+  transform: scale(1.04);
+}
+
+.pillar .pl-line {
+  stroke-dasharray: 200;
+}
+
+.pillar:hover .pl-line {
+  animation: pl-draw 1s var(--ease-sol);
+}
+
+@keyframes pl-draw {
+  from {
+    stroke-dashoffset: 200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.pillar .pl-q {
+  transition: transform 0.7s var(--ease-sol);
+}
+
+.pillar:hover .pl-q1 {
+  transform: translate(6px, -6px);
+}
+.pillar:hover .pl-q2 {
+  transform: translate(-6px, -6px);
+}
+.pillar:hover .pl-q3 {
+  transform: translate(6px, 6px);
+}
+.pillar:hover .pl-q4 {
+  transform: translate(-6px, 6px);
+}
+
+/* --- Links de texto ---------------------------------------------------- */
+
+.link-sol {
+  transition: color 0.25s;
+}
+
+.link-sol:hover {
+  color: var(--color-sol-3);
+}
+
+/* --- Movimento reduzido: nada se mexe ---------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

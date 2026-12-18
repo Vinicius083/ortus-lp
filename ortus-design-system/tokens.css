@@ -1,0 +1,185 @@
+/* Ortus — generated from tokens.json */
+:root, [data-theme="dia"] {
+  --fundo: var(--dia-5); /* Fundo da página. Dia no tema Dia, Madrugada no tema Madrugada. */
+  --superficie: var(--dia-4); /* Cards, painéis e áreas elevadas sobre `fundo`. */
+  --texto: var(--madrugada-1); /* Texto principal e títulos, sobre `fundo` e `superficie` (15,6:1 ou mais nos dois temas). */
+  --texto-apoio: var(--penumbra-3); /* Legendas, descrições e rodapés, sobre `fundo` e `superficie` (Dia 7,9:1 e 7,4:1; Madrugada 7,0:1 e 6,1:1). */
+  --destaque: var(--primeiro-sol-3); /* Primeiro Sol: o símbolo, grafismos, títulos grandes e o preenchimento da ação principal. Pouco e certeiro: até 5% da tela. */
+  --destaque-texto: var(--primeiro-sol-2); /* Texto laranja (rótulos de seção, links) sobre `fundo`: Dia 4,5:1, Madrugada 5,2:1. Sobre `superficie` no tema Dia cai para 4,2:1: use só a partir de 24px. */
+  --destaque-sobre: var(--madrugada-1); /* Texto e logo sobre `destaque` (5,2:1), nos dois temas. Nunca branco em texto corrido sobre o laranja. */
+  --linha: var(--dia-2); /* Divisores de 1px e bordas de card, como nas páginas do guia. Decorativo: não carrega significado sozinho. */
+  --foco: var(--primeiro-sol-2); /* Anel de foco do teclado, 2px sólido com 2px de folga: 4,2:1 ou mais sobre `fundo` e `superficie` nos dois temas. */
+  --borda: var(--penumbra-4); /* Contorno de campos, checkbox, rádio e switch desligado: 3:1 ou mais sobre `fundo` e `superficie` (Dia 5,1:1 e 4,8:1; Madrugada 4,9:1 e 4,3:1). */
+  --contraste-15: rgba(23, 23, 23, 0.15); /* A cor de contraste do tema a 15%: o fill que o botão stroke ganha no hover. Texto sobre ele é `texto` (Dia 11,6:1 ou mais; Madrugada 9,1:1 ou mais). Translúcido de propósito: funciona sobre `fundo` e `superficie`. */
+  --destaque-15: rgba(242, 86, 35, 0.15); /* Primeiro Sol a 15%: o fill que o botão stroke laranja ganha no hover. Texto sobre ele é `texto`. Translúcido: funciona sobre `fundo` e `superficie`. */
+  --info: var(--penumbra-3); /* Estado informativo: ícone e título de aviso, tag e toast. Neutro de propósito (a Ortus não usa azul). Sobre `fundo` e `info-fundo` (Dia 6,7:1 ou mais; Madrugada 5,1:1 ou mais). */
+  --info-fundo: var(--dia-3); /* Fundo do aviso e da tag informativos. Texto sobre ele é `texto` ou `info`. */
+  --sucesso: #2e6b47; /* Estado de sucesso: ícone, título e texto curto. Sobre `fundo`, `superficie` e `sucesso-fundo`: 5,3:1 ou mais nos dois temas. Sempre com ícone ou palavra, nunca só a cor. */
+  --sucesso-fundo: #e2eee5; /* Fundo do aviso e da tag de sucesso. Texto sobre ele é `texto` ou `sucesso`. */
+  --atencao: #7a5400; /* Estado de atenção: ícone, título e texto curto. Sobre `fundo`, `superficie` e `atencao-fundo`: 5,7:1 ou mais nos dois temas. Sempre com ícone ou palavra. */
+  --atencao-fundo: #f6ebd2; /* Fundo do aviso e da tag de atenção. Texto sobre ele é `texto` ou `atencao`. */
+  --erro: #b3261e; /* Estado de erro: ícone, borda e mensagem de campo inválido, aviso e toast. Sobre `fundo`, `superficie` e `erro-fundo`: 5,3:1 ou mais nos dois temas. Mais escuro (Dia) e mais rosado (Madrugada) que o Primeiro Sol, para não se confundir com o destaque; sempre com ícone ou palavra. */
+  --erro-fundo: #f9e2de; /* Fundo do aviso e da tag de erro. Texto sobre ele é `texto` ou `erro`. */
+  --madrugada-1: #171717; /* BASE. Fundo do tema Madrugada e texto do tema Dia; 40% de qualquer peça. */
+  --madrugada-2: #242423; /* Superfície elevada (cards, painéis) no tema Madrugada. */
+  --madrugada-3: #313131; /* Madrugada: o instante antes da luz. Variação 3 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `madrugada-1`. */
+  --madrugada-4: #414140; /* Madrugada: o instante antes da luz. Variação 4 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `madrugada-1`. */
+  --madrugada-5: #565655; /* Madrugada: o instante antes da luz. Variação 5 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `madrugada-1`. */
+  --penumbra-1: #363636; /* Penumbra: a transição. Variação 1 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `penumbra-3`. */
+  --penumbra-2: #414141; /* Penumbra: a transição. Variação 2 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `penumbra-3`. */
+  --penumbra-3: #4d4d4d; /* BASE. Texto de apoio sobre Dia (7,9:1) e superfícies escuras de apoio. 10% da peça. Nunca leva laranja por cima (Primeiro Sol sobre Penumbra é 2,5:1: evitar). */
+  --penumbra-4: #696968; /* Penumbra: a transição. Variação 4 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `penumbra-3`. */
+  --penumbra-5: #868685; /* Penumbra: a transição. Variação 5 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `penumbra-3`. */
+  --primeiro-sol-1: #943f26; /* Primeiro Sol: a única cor de destaque. Variação 1 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `primeiro-sol-3`. */
+  --primeiro-sol-2: #c24b26; /* Texto laranja sobre fundo claro (4,5:1 sobre `dia-5`; 4,2:1 sobre `dia-4`, só a partir de 24px). Rótulos de seção no tema Dia. */
+  --primeiro-sol-3: #f25623; /* BASE. A única cor de destaque: títulos grandes, grafismos, o símbolo. No máximo 5% da peça. Texto sobre ela é `madrugada-1` (5,2:1); `dia-5` sobre ela só em títulos e grafismos (3,2:1). */
+  --primeiro-sol-4: #fb9576; /* Primeiro Sol: a única cor de destaque. Variação 4 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `primeiro-sol-3`. */
+  --primeiro-sol-5: #fdcbba; /* Primeiro Sol: a única cor de destaque. Variação 5 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `primeiro-sol-3`. */
+  --bruma-1: #878787; /* Bruma: a névoa da manhã. Variação 1 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `bruma-3`. */
+  --bruma-2: #a2a2a2; /* Texto de apoio no tema Madrugada (7,0:1 sobre `madrugada-1`, 6,1:1 sobre `madrugada-2`). */
+  --bruma-3: #bebebe; /* BASE. Linhas e divisores; 12% da peça. Não é cor de texto sobre fundo claro (1,7:1). */
+  --bruma-4: #d5d4d3; /* Bruma: a névoa da manhã. Variação 4 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `bruma-3`. */
+  --bruma-5: #e9e8e6; /* Bruma: a névoa da manhã. Variação 5 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `bruma-3`. */
+  --areia-1: #949089; /* Areia: a praia da Ponta do Seixas. Variação 1 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `areia-4`. */
+  --areia-2: #b4aea6; /* Areia: a praia da Ponta do Seixas. Variação 2 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `areia-4`. */
+  --areia-3: #cfc8bf; /* Areia: a praia da Ponta do Seixas. Variação 3 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `areia-4`. */
+  --areia-4: #e7dfd4; /* BASE. Papel e tecido: blocos quentes, brindes, impressos. Texto sobre ela é `madrugada-1` (13,6:1) em qualquer tema. 8% da peça. */
+  --areia-5: #f0ece6; /* Areia: a praia da Ponta do Seixas. Variação 5 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `areia-4`. */
+  --dia-1: #cfcecc; /* Dia: a luz que chegou. Variação 1 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `dia-5`. */
+  --dia-2: #dcdbd8; /* Divisores e bordas de card no tema Dia. */
+  --dia-3: #e6e5e2; /* Dia: a luz que chegou. Variação 3 de 5 (1 = mais escura). Use para tons de grafismo e estados; base é `dia-5`. */
+  --dia-4: #f0efec; /* Superfície elevada (cards, painéis de exibição) no tema Dia. */
+  --dia-5: #f8f7f4; /* BASE. Fundo do tema Dia e texto do tema Madrugada (16,7:1 sobre `madrugada-1`). 25% da peça. */
+  --brilho: 0 0 2px 0 rgba(242, 86, 35, 0.45), 0 0 12px 1px rgba(242, 86, 35, 0.40), 0 0 28px 4px rgba(242, 86, 35, 0.24), 0 0 56px 8px rgba(242, 86, 35, 0.12); /* Glow do hover do botão fill laranja (`destaque`): sem deslocamento, em camadas de 2, 12, 28 e 56px de Primeiro Sol que iluminam por igual em volta do botão. Só no hover e só em botões; nunca como sombra de card. */
+}
+[data-theme="madrugada"] {
+  --fundo: var(--madrugada-1);
+  --superficie: var(--madrugada-2);
+  --texto: var(--dia-5);
+  --texto-apoio: var(--bruma-2);
+  --destaque: var(--primeiro-sol-3);
+  --destaque-texto: var(--primeiro-sol-3);
+  --destaque-sobre: var(--madrugada-1);
+  --linha: #3a3a3a;
+  --foco: var(--primeiro-sol-3);
+  --borda: var(--penumbra-5);
+  --contraste-15: rgba(248, 247, 244, 0.15);
+  --destaque-15: rgba(242, 86, 35, 0.15);
+  --info: var(--bruma-2);
+  --info-fundo: var(--madrugada-3);
+  --sucesso: #7dc49b;
+  --sucesso-fundo: #1c2e23;
+  --atencao: #e3b55a;
+  --atencao-fundo: #33291a;
+  --erro: #ff8095;
+  --erro-fundo: #3a1e24;
+  --brilho: 0 0 2px 0 rgba(242, 86, 35, 0.55), 0 0 12px 1px rgba(242, 86, 35, 0.50), 0 0 28px 4px rgba(242, 86, 35, 0.30), 0 0 56px 8px rgba(242, 86, 35, 0.15);
+}
+:root {
+  --espaco-1: 8px; /* 1 módulo. O vão do símbolo; folga mínima entre ícone e texto. */
+  --espaco-2: 16px; /* 2 módulos. Entre rótulo e título; entre itens de lista. */
+  --espaco-3: 24px; /* 3 módulos. Padding de card pequeno; entre parágrafos e blocos curtos. */
+  --espaco-4: 32px; /* 4 módulos. Padding de card e de painel; colunas de grade. */
+  --espaco-6: 48px; /* 6 módulos. Entre grupos de conteúdo dentro de uma seção. */
+  --espaco-8: 64px; /* 8 módulos. Entre seções. */
+  --espaco-12: 96px; /* 12 módulos: a grade inteira do símbolo. Respiro grande entre blocos de página. */
+  --espaco-16: 128px; /* 16 módulos. Margem lateral das peças em 1920px, como no guia. */
+  --raio-0: 0; /* O símbolo, grafismos e blocos que sangram a página. Ângulo reto, de orthós. */
+  --raio-controle: 8px; /* Botões, campos, checkbox (metade), tags, avisos e toasts: um módulo. Mude só este valor para deixar todos os controles mais retos ou mais redondos. */
+  --raio-card: 24px; /* Cards de composição e de versão de cor (peças de redes, cartões de exemplo). */
+  --raio-painel: 32px; /* Painéis grandes de exibição: o fundo atrás do logo, áreas de destaque. */
+  --raio-icone: 22.5%; /* Ícone de aplicativo: 22,5% do lado (36px num ícone de 160px), com o símbolo em 50% do lado, centralizado. */
+  --font-sans: "Kind Sans", system-ui, sans-serif;
+  --text-display: 100 96px/1 var(--font-sans); /* Thin, 96px (72pt no impresso), entrelinha 100%, –2%. Uma frase curta por peça, a partir de 48px. */
+  --text-titulo: 400 48px/1.1 var(--font-sans); /* Regular, 48px (32pt), entrelinha 110%, –1%. Títulos de página e de seção. */
+  --text-subtitulo: 300 28px/1.25 var(--font-sans); /* Light, 28px (18pt), entrelinha 125%. Subtítulos e frases de destaque. */
+  --text-corpo: 400 18px/1.5 var(--font-sans); /* Regular, 18px (10pt), entrelinha 150%. Todo texto corrido. */
+  --text-rotulo: 700 12px/1.4 var(--font-sans); /* Bold, 12px, +10%, SEMPRE em caixa-alta (text-transform: uppercase). Rótulos, coordenadas, numeração de seção. */
+  --text-interface-titulo: 400 20px/28px var(--font-sans); /* Regular, 20/28. Título de card, aviso, modal e toast. */
+  --text-interface: 400 16px/24px var(--font-sans); /* Regular, 16/24. Texto de campo, valor digitado, texto corrido de tela. */
+  --text-legenda: 400 14px/20px var(--font-sans); /* Regular, 14/20. Ajuda de campo, mensagem de erro, texto de toast e de tag longa. */
+}
+.display {
+  font-family: var(--font-sans);
+  font-size: 96px;
+  line-height: 1;
+  font-weight: 100;
+  letter-spacing: -0.02em;
+}
+.titulo {
+  font-family: var(--font-sans);
+  font-size: 48px;
+  line-height: 1.1;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.subtitulo {
+  font-family: var(--font-sans);
+  font-size: 28px;
+  line-height: 1.25;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.corpo {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.rotulo {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.interface-titulo {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.interface {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.legenda {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Kind Sans";
+  src: url("fonts/KindSans-Thin.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kind Sans";
+  src: url("fonts/KindSans-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kind Sans";
+  src: url("fonts/KindSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kind Sans";
+  src: url("fonts/KindSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

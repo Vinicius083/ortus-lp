@@ -1,0 +1,214 @@
+{
+  "manifestVersion": 3,
+  "name": "Ortus",
+  "namespace": "Ortus",
+  "files": [
+    "assets/Grafismos/README.md",
+    "assets/Logo/README.md",
+    "fonts/KindSans-Bold.woff2",
+    "fonts/KindSans-Light.woff2",
+    "fonts/KindSans-Regular.woff2",
+    "fonts/KindSans-Thin.woff2",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [],
+  "assetGroups": [
+    {
+      "name": "Logo",
+      "order": [
+        "ortus-horizontal-positiva.svg",
+        "ortus-horizontal-negativa.svg",
+        "ortus-horizontal-mono-escura.svg",
+        "ortus-horizontal-mono-clara.svg",
+        "ortus-vertical-positiva.svg",
+        "ortus-vertical-negativa.svg",
+        "ortus-vertical-mono-escura.svg",
+        "ortus-vertical-mono-clara.svg",
+        "orto-simbolo.svg",
+        "orto-simbolo-escuro.svg",
+        "orto-simbolo-claro.svg",
+        "ortus-logotipo-escuro.svg",
+        "ortus-logotipo-claro.svg",
+        "ortus-icone-app.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Logo/ortus-horizontal-positiva.svg",
+          "id": "f0934339b6d3af099bc2562ae363c174"
+        },
+        {
+          "path": "assets/Logo/ortus-horizontal-negativa.svg",
+          "id": "32ad0b7f1b85891735f4d6085faa73ea"
+        },
+        {
+          "path": "assets/Logo/ortus-horizontal-mono-escura.svg",
+          "id": "f060cd11df5ac127560108ed717fd72f"
+        },
+        {
+          "path": "assets/Logo/ortus-horizontal-mono-clara.svg",
+          "id": "ab84d52964413fd3caf6b709b7764bc6"
+        },
+        {
+          "path": "assets/Logo/ortus-vertical-positiva.svg",
+          "id": "eecba3c5eba174fb89e205039ca57179"
+        },
+        {
+          "path": "assets/Logo/ortus-vertical-negativa.svg",
+          "id": "606b4afc6aee71470c7b660d8eaa9445"
+        },
+        {
+          "path": "assets/Logo/ortus-vertical-mono-escura.svg",
+          "id": "0861b913eebcf67b70e1a5d991dd2e1b"
+        },
+        {
+          "path": "assets/Logo/ortus-vertical-mono-clara.svg",
+          "id": "958cafb951658266c584b68287a9c2ae"
+        },
+        {
+          "path": "assets/Logo/orto-simbolo.svg",
+          "id": "990350b086a811b8f1907956f5b6b752"
+        },
+        {
+          "path": "assets/Logo/orto-simbolo-escuro.svg",
+          "id": "1a1ad7e6cd2feb7ed920dbb2dadca59d"
+        },
+        {
+          "path": "assets/Logo/orto-simbolo-claro.svg",
+          "id": "61ae56e5bdd061825bcf5bad522fc73d"
+        },
+        {
+          "path": "assets/Logo/ortus-logotipo-escuro.svg",
+          "id": "ba4db21b993f4fb6c04a1eb745d6789c"
+        },
+        {
+          "path": "assets/Logo/ortus-logotipo-claro.svg",
+          "id": "1bcb92bd9d671b36e5e1b8e7c8ef42a2"
+        },
+        {
+          "path": "assets/Logo/ortus-icone-app.svg",
+          "id": "d70daf1bb073804c654bee59a8ee6390"
+        }
+      ]
+    },
+    {
+      "name": "Grafismos",
+      "tile": "l",
+      "order": [
+        "orto-sol-inteiro.svg",
+        "orto-sol-inteiro-escuro.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Grafismos/orto-sol-inteiro.svg",
+          "id": "739fa1552f77e338050d8e7ce60706f4"
+        },
+        {
+          "path": "assets/Grafismos/orto-sol-inteiro-escuro.svg",
+          "id": "dd298e71f7422e0869e47daca0013d31"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Grafismos/orto-sol-inteiro-escuro.svg": {
+        "store": "blob",
+        "id": "dd298e71f7422e0869e47daca0013d31",
+        "bytes": 2109,
+        "type": "image/svg+xml"
+      },
+      "assets/Grafismos/orto-sol-inteiro.svg": {
+        "store": "blob",
+        "id": "739fa1552f77e338050d8e7ce60706f4",
+        "bytes": 2109,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/orto-simbolo-claro.svg": {
+        "store": "blob",
+        "id": "61ae56e5bdd061825bcf5bad522fc73d",
+        "bytes": 592,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/orto-simbolo-escuro.svg": {
+        "store": "blob",
+        "id": "1a1ad7e6cd2feb7ed920dbb2dadca59d",
+        "bytes": 592,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/orto-simbolo.svg": {
+        "store": "blob",
+        "id": "990350b086a811b8f1907956f5b6b752",
+        "bytes": 592,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-horizontal-mono-clara.svg": {
+        "store": "blob",
+        "id": "ab84d52964413fd3caf6b709b7764bc6",
+        "bytes": 22681,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-horizontal-mono-escura.svg": {
+        "store": "blob",
+        "id": "f060cd11df5ac127560108ed717fd72f",
+        "bytes": 22681,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-horizontal-negativa.svg": {
+        "store": "blob",
+        "id": "32ad0b7f1b85891735f4d6085faa73ea",
+        "bytes": 22681,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-horizontal-positiva.svg": {
+        "store": "blob",
+        "id": "f0934339b6d3af099bc2562ae363c174",
+        "bytes": 22681,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-icone-app.svg": {
+        "store": "blob",
+        "id": "d70daf1bb073804c654bee59a8ee6390",
+        "bytes": 688,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-logotipo-claro.svg": {
+        "store": "blob",
+        "id": "1bcb92bd9d671b36e5e1b8e7c8ef42a2",
+        "bytes": 21530,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-logotipo-escuro.svg": {
+        "store": "blob",
+        "id": "ba4db21b993f4fb6c04a1eb745d6789c",
+        "bytes": 21530,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-vertical-mono-clara.svg": {
+        "store": "blob",
+        "id": "958cafb951658266c584b68287a9c2ae",
+        "bytes": 23175,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-vertical-mono-escura.svg": {
+        "store": "blob",
+        "id": "0861b913eebcf67b70e1a5d991dd2e1b",
+        "bytes": 23175,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-vertical-negativa.svg": {
+        "store": "blob",
+        "id": "606b4afc6aee71470c7b660d8eaa9445",
+        "bytes": 23175,
+        "type": "image/svg+xml"
+      },
+      "assets/Logo/ortus-vertical-positiva.svg": {
+        "store": "blob",
+        "id": "eecba3c5eba174fb89e205039ca57179",
+        "bytes": 23175,
+        "type": "image/svg+xml"
+      }
+    },
+    "blobBytesUsed": 233166
+  }
+}

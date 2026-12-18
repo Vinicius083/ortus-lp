@@ -1,0 +1,45 @@
+<!-- @dsCard group="Ações" height=360 width=880 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Botao</title>
+<style>
+  html, body { margin: 0; }
+  body { background: var(--fundo); color: var(--texto); font-family: var(--font-sans); }
+  .demo { box-sizing: border-box; padding: var(--espaco-4); display: flex; flex-direction: column; gap: var(--espaco-3); }
+  .linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--espaco-3); }
+  .legenda-demo { width: 72px; font: var(--text-rotulo, 700 12px/1.4 "Kind Sans", system-ui, sans-serif); letter-spacing: 0.1em; text-transform: uppercase; color: var(--texto-apoio); }
+  .demo { padding: var(--espaco-6); gap: var(--espaco-4); }
+  .linha { gap: var(--espaco-2); }
+  .linha--hover { gap: var(--espaco-6); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  var O = window.Ortus, h = React.createElement;
+  function L(t) { return h('span', { className: 'legenda-demo' }, t); }
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'demo' },
+    h('div', { className: 'linha' }, L('Fill'),
+      h(O.Botao, null, 'Vamos conversar'),
+      h(O.Botao, { tom: 'neutro' }, 'Ver proposta'),
+      h(O.Botao, { iconeFim: h(O.Icones.seta) }, 'Agendar visita'),
+      h(O.Botao, { disabled: true }, 'Enviar')),
+    h('div', { className: 'linha' }, L('Stroke'),
+      h(O.Botao, { variante: 'stroke' }, 'Vamos conversar'),
+      h(O.Botao, { variante: 'stroke', tom: 'neutro' }, 'Cancelar'),
+      h(O.Botao, { variante: 'stroke', tom: 'neutro', disabled: true }, 'Enviar')),
+    h('div', { className: 'linha linha--hover' }, L('Hover'),
+      h(O.Botao, { 'data-forcar': 'hover' }, 'Fill'),
+      h(O.Botao, { tom: 'neutro', 'data-forcar': 'hover' }, 'Fill neutro'),
+      h(O.Botao, { variante: 'stroke', 'data-forcar': 'hover' }, 'Stroke'),
+      h(O.Botao, { variante: 'stroke', tom: 'neutro', 'data-forcar': 'hover' }, 'Stroke neutro')),
+    h('div', { className: 'linha' }, L('Tamanhos'),
+      h(O.Botao, { tamanho: 'p' }, 'Pequeno'),
+      h(O.Botao, null, 'Médio'),
+      h(O.Botao, { tamanho: 'g' }, 'Grande'))
+  ));
+</script>
+</body>
+</html>

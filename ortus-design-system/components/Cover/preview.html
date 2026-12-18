@@ -1,0 +1,56 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Ortus</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--fundo); color:var(--texto); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; }
+  .art svg { display:block; width:480px; height:288px; }
+  .slab { fill:var(--texto); }
+  .mod { fill:var(--madrugada-3); }
+  [data-theme="madrugada"] .mod { fill:var(--dia-3); }
+  .sol { fill:var(--destaque); }
+  .areia { fill:var(--areia-4); }
+  .cut { fill:var(--fundo); }
+  .reto { rx:var(--raio-0); }
+  .words { position:absolute; left:var(--espaco-6); bottom:var(--espaco-6); max-width:440px; }
+  .name { margin:0; font-size:120px; line-height:.95; font-weight:100; letter-spacing:-.02em; color:var(--texto); }
+  .tag { margin:var(--espaco-1) 0 0 4px; font-size:14px; line-height:20px; color:var(--texto-apoio); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      texto slab 288×288 (Madrugada no tema Dia) · destaque 192×192 · areia-4 192×96 — os três blocos ocupam a metade direita, 960×288
+  arrangement grade modular rente, células de espaco-12 (96 = a grade do símbolo): laje 3×3 à esquerda, Areia em cima e Primeiro Sol embaixo à direita
+  pattern     módulo do núcleo, de "o quarto de círculo do símbolo em quatro posições": 9 quartos de círculo de raio 96 em madrugada-3 (dia-3 no tema Madrugada), tom sobre tom como no guia, um só em destaque no canto inferior esquerdo, onde o sol nasce; no bloco laranja, o vão do núcleo (raio 80 a 96) recortado em fundo
+  scales      lados em espaco-12; vão espaco-2 (16); cantos raio-0 em tudo, como o símbolo
+-->
+<rect class="slab reto" x="0" y="0" width="288" height="288" rx="0"/>
+<path class="mod" d="M0 0 L96 0 A96 96 0 0 1 0 96 Z"/>
+<path class="mod" d="M192 96 L96 96 A96 96 0 0 1 192 0 Z"/>
+<path class="mod" d="M192 96 L192 0 A96 96 0 0 1 288 96 Z"/>
+<path class="mod" d="M96 96 L96 192 A96 96 0 0 1 0 96 Z"/>
+<path class="mod" d="M96 96 L192 96 A96 96 0 0 1 96 192 Z"/>
+<path class="mod" d="M288 192 L192 192 A96 96 0 0 1 288 96 Z"/>
+<path class="sol" d="M0 288 L0 192 A96 96 0 0 1 96 288 Z"/>
+<path class="mod" d="M192 192 L192 288 A96 96 0 0 1 96 192 Z"/>
+<path class="mod" d="M192 192 L288 192 A96 96 0 0 1 192 288 Z"/>
+<rect class="areia reto" x="288" y="0" width="192" height="96" rx="0"/>
+<rect class="sol reto" x="288" y="96" width="192" height="192" rx="0"/>
+<path class="cut" d="M288 192 A96 96 0 0 1 384 288 L368 288 A80 80 0 0 0 288 208 Z"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Ortus</h1>
+<p class="tag">A luz chega pra todos.</p>
+</div>
+</div>
+</body>
+</html>

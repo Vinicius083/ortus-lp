@@ -1,0 +1,27 @@
+<!-- @dsCard group="Formulário" height=220 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CampoSelect</title>
+<style>
+  html, body { margin: 0; }
+  body { background: var(--fundo); color: var(--texto); font-family: var(--font-sans); }
+  .demo { box-sizing: border-box; padding: var(--espaco-4); display: flex; flex-direction: column; gap: var(--espaco-3); }
+  .linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--espaco-3); }
+  .legenda-demo { width: 72px; font: var(--text-rotulo, 700 12px/1.4 "Kind Sans", system-ui, sans-serif); letter-spacing: 0.1em; text-transform: uppercase; color: var(--texto-apoio); }
+  .grade { display: grid; grid-template-columns: 1fr 1fr; gap: var(--espaco-3); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  var O = window.Ortus, h = React.createElement;
+  var tamanhos = ['Até 10 pessoas', '11 a 50 pessoas', '51 a 200 pessoas', 'Mais de 200 pessoas'];
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'demo grade' },
+    h(O.CampoSelect, { rotulo: 'Tamanho da empresa', placeholder: 'Escolha uma faixa', opcoes: tamanhos, ajuda: 'Ajuda a gente a montar a proposta.' }),
+    h(O.CampoSelect, { rotulo: 'Como conheceu a Ortus', placeholder: 'Escolha uma opção', opcoes: ['Indicação', 'Antes do Sol', 'Redes sociais'], erro: 'Escolha uma opção para continuar.' })
+  ));
+</script>
+</body>
+</html>

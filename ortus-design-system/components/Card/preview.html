@@ -1,0 +1,30 @@
+<!-- @dsCard group="Conteúdo" height=300 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Card</title>
+<style>
+  html, body { margin: 0; }
+  body { background: var(--fundo); color: var(--texto); font-family: var(--font-sans); }
+  .demo { box-sizing: border-box; padding: var(--espaco-4); display: flex; flex-direction: column; gap: var(--espaco-3); }
+  .linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--espaco-3); }
+  .legenda-demo { width: 72px; font: var(--text-rotulo, 700 12px/1.4 "Kind Sans", system-ui, sans-serif); letter-spacing: 0.1em; text-transform: uppercase; color: var(--texto-apoio); }
+  .grade { display: grid; grid-template-columns: 1fr 1fr; gap: var(--espaco-3); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  var O = window.Ortus, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'demo grade' },
+    h(O.Card, { rotulo: 'Estoque', titulo: 'Seu estoque saiu da planilha.',
+      acoes: [h(O.Botao, { key: 'a', tamanho: 'p' }, 'Ver estoque'), h(O.Botao, { key: 'b', tamanho: 'p', variante: 'stroke', tom: 'neutro' }, 'Ajustar alertas')] },
+      'O sistema avisa quando falta produto e mostra o que vende mais.'),
+    h(O.Card, { contorno: true, rotulo: 'Antes do Sol', titulo: 'Um café cedo, uma vez por mês.',
+      acoes: h(O.Botao, { tamanho: 'p', variante: 'stroke' }, 'Quero participar') },
+      'Clientes e devs em João Pessoa, antes do expediente.')
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!-- @dsCard group="Feedback" height=460 -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Aviso</title>
+<style>
+  html, body { margin: 0; }
+  body { background: var(--fundo); color: var(--texto); font-family: var(--font-sans); }
+  .demo { box-sizing: border-box; padding: var(--espaco-4); display: flex; flex-direction: column; gap: var(--espaco-3); }
+  .linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--espaco-3); }
+  .legenda-demo { width: 72px; font: var(--text-rotulo, 700 12px/1.4 "Kind Sans", system-ui, sans-serif); letter-spacing: 0.1em; text-transform: uppercase; color: var(--texto-apoio); }
+  .demo { gap: var(--espaco-2); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  var O = window.Ortus, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'demo' },
+    h(O.Aviso, { titulo: 'Recebemos sua mensagem.' }, 'Até as 16h você tem retorno.'),
+    h(O.Aviso, { tom: 'sucesso', titulo: 'Proposta enviada.' }, 'Escopo, prazo e valor estão no seu e-mail.'),
+    h(O.Aviso, { tom: 'atencao', titulo: 'Faltam 3 produtos no estoque.', acao: h(O.LinkAcao, null, 'Ver produtos') }, 'Os pedidos de amanhã precisam deles.'),
+    h(O.Aviso, { tom: 'erro', titulo: 'Não deu para salvar.', onFechar: function () {} }, 'A conexão caiu. Seus dados continuam aqui: tente de novo.')
+  ));
+</script>
+</body>
+</html>
