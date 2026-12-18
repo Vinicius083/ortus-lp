@@ -3,6 +3,7 @@ import { Hero } from "@/components/sections/Hero";
 import { Manifesto } from "@/components/sections/Manifesto";
 import { Services } from "@/components/sections/Services";
 import { Dawn } from "@/components/sections/Dawn";
+import { HowWeWork } from "@/components/sections/HowWeWork";
 
 export default function Home() {
   return (
@@ -19,6 +20,10 @@ export default function Home() {
         <Manifesto />
         <Services />
         <Dawn />
+        {/* Do 04 ao 07 a página é clara: o cabeçalho troca de tema e de logo aqui */}
+        <div data-header="dia" data-theme="dia" className="bg-dia-5 text-madrugada-1">
+          <HowWeWork />
+        </div>
       </main>
     </>
   );
