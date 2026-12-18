@@ -5,6 +5,7 @@ import { Services } from "@/components/sections/Services";
 import { Dawn } from "@/components/sections/Dawn";
 import { HowWeWork } from "@/components/sections/HowWeWork";
 import { Promises } from "@/components/sections/Promises";
+import { Pillars } from "@/components/sections/Pillars";
 
 export default function Home() {
   return (
@@ -25,6 +26,7 @@ export default function Home() {
         <div data-header="dia" data-theme="dia" className="bg-dia-5 text-madrugada-1">
           <HowWeWork />
           <Promises />
+          <Pillars />
         </div>
       </main>
     </>
